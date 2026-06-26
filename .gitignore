@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+toolenv/
+
+# Vector stores (regenerated at runtime)
+chroma_db_*/
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
